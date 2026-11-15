@@ -5,7 +5,7 @@ Repositório da equipe de Qualidade de Software para validação do sistema **Me
 ## Equipe
 - Lincoln Diogo Ferreira de Oliveira — Matrícula 2313080158
 - Jeferson Tiago Ribeiro Costa — Matrícula 2313081020
-- David Lucas Cordeiro de Vasconcelos — Matrícula [Matrícula]
+- David Lucas Cordeiro de Vasconcelos — Matrícula 2313081104
 
 ## Estrutura Planejada
 - `docs/` — Plano de testes, casos de teste e relatórios
